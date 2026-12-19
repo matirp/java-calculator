@@ -1,4 +1,4 @@
-﻿package main.java.com.chatura.calculator;
+package main.java.com.chatura.calculator;
 
 public class Main {
     public static void main(String[] args) {
